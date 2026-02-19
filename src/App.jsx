@@ -3,7 +3,7 @@ import { useState } from "react";
 // ─── IMPORTANT ───────────────────────────────────────────────────────────────
 // Replace the empty string below with your Anthropic API key.
 // Get one free at: https://console.anthropic.com
-const ANTHROPIC_API_KEY = "YOUR_API_KEY_HERE";
+const ANTHROPIC_API_KEY = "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";
 // ─────────────────────────────────────────────────────────────────────────────
 
 const SYSTEM_PROMPT = `You are an expert Pinduoduo (拼多多) fashion search strategist. Your job is to take a user's fashion inspiration and generate the most effective Chinese search keywords for finding exactly what they want on Pinduoduo.
