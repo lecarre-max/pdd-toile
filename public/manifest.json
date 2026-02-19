@@ -1,0 +1,10 @@
+{
+  "name": "PDD Keyword Atelier",
+  "short_name": "PDD Atelier",
+  "description": "Find fashion on Pinduoduo with the perfect Chinese keywords",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe4",
+  "theme_color": "#2c5282",
+  "icons": []
+}
